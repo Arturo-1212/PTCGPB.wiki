@@ -1,4 +1,3 @@
-# Pokemon TCG Pocket Bot
 ## Running the bot
 ### Feature 1: Rolling for God Packs (GPs) 🌟
 - Rerolls accounts opening 1 to 5 packs in mere minutes, from account creation to deletion stopping an instance if it gets a god pack.
