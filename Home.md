@@ -57,7 +57,7 @@ In the Accounts folder you will find an inject and extract ahk script. This is s
 - HDR off
 
 #### Step 5: Download the PTCGP Bot
-- Download the [PTCGP Bot Latest Release](https://github.com/hoytdj/PTCGPB/releases/latest) zip.
+- Download the [PTCGP Bot Latest Release](https://github.com/Arturo-1212/PTCGPB/releases/latest) zip.
 - Extract it by right clicking the zip > extract.
 
 #### Step 6: Start the Bot
