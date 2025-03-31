@@ -1,4 +1,4 @@
-## Running the bot
+# Running the bot
 ### Feature 1: Rolling for God Packs (GPs) 🌟
 - Rerolls accounts opening 1 to 5 packs in mere minutes, from account creation to deletion stopping an instance if it gets a god pack.
 - It can run behind windows in the background (not minimized) and does not take control of your mouse or keyboard!
@@ -16,7 +16,7 @@ This feature is available on the Main instance only and is so you can verify if 
 ### Feature 3: Extract and Inject Accounts 📱
 In the Accounts folder you will find an inject and extract ahk script. This is so you can inject or extract XML data which is where the accounts log-in info is saved. Run it and input the required info.
 
-## Install
+# Install
 #### Step 1: Install AutoHotKey
 - Download and install [AutoHotKey v1.x](https://www.autohotkey.com/download/ahk-install.exe)
 
@@ -66,7 +66,7 @@ In the Accounts folder you will find an inject and extract ahk script. This is s
 - ❗**Allow adb to run and through the firewall if it asks you**
 - ❗**On first run after pressing start you will be prompted for super user access in each instance. Select to allow forever.** If you are not prompted make sure you have root settings enabled then try again.
 
-## Bot Setup
+# Bot Setup
 <a href="https://github.com/user-attachments/assets/41d8fa58-ada4-4cee-8313-fa745d2c887f" target="_blank">
   <img src="https://github.com/user-attachments/assets/41d8fa58-ada4-4cee-8313-fa745d2c887f" width="400"/>
 </a>
@@ -151,6 +151,7 @@ Check any booster pack(s) you wish for the bot to open. Each run, packs will be 
 0432320089993732
 9113546477664971 |  | 5/5 | Charizard
 ```
-
-## License
+# Troubleshooting
+# FAQ
+# License
 This project is licensed under the Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0), which allows you to use, modify, and share the software only for non-commercial purposes. Commercial use, including using the software to provide paid services or selling it (even if donations are involved), is not allowed under this license.
