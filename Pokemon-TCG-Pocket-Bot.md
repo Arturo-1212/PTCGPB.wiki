@@ -123,7 +123,7 @@ Check any booster pack(s) you wish for the bot to open. Each run, packs will be 
 
 #### 7) Card Detection
 - **Single Full Art**, **Single Rainbow**, **Single Trainer** (checkboxes) - When checked, non-GP packs opened with these cards will be saved and treated as a valid pack.
-- **Double 2 Star** (a.k.a. "Demigod pack") (checkbox) - When checked, non-GP packed opened with at least two 2 star card will be saved and treaded as a valid pack.
+- **Double 2 Star** (a.k.a. "Demigod pack") (checkbox) - When checked, non-GP packed opened with at least two 2 star card will be saved and treated as a valid pack.
 - **Only for Shining Booster** (checkbox) - When checked the above settings will only apply to Shining Revelry booster packs.
 - **Ignore Invalid Packs** (checkbox) - Typically card detection option above don't account for other cards in the pack which may invalidate. When checked, Crowns, Shinies, and Immersives, will be invalidate an otherwise valid pack.
 - **Save Crowns**, **Save Shiny**, **Save Immersives** - These cards will invalidate a God Pack and typically the account will not be saved. When checked, these invalid GPs will still be saved.
