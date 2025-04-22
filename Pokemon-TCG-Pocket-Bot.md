@@ -1,3 +1,5 @@
+# As of April 22, 2025: DeNA has released an update that has affected the state of rerolling. Please follow the [Discord](https://discord.com/channels/1330305075393986703/1330570149719310336) for further updates.
+
 # Running the bot
 ### Feature 1: Rolling for God Packs (GPs) 🌟
 - Rerolls accounts opening 1 to 5 packs in mere minutes, from account creation to deletion stopping an instance if it gets a god pack.
