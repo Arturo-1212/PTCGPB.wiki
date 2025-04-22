@@ -1,5 +1,7 @@
 # As of April 22, 2025: DeNA has released an update that has affected the state of rerolling. Please follow the [Discord](https://discord.com/channels/1330305075393986703/1330570149719310336) for further updates.
 
+Currently: The only known Wonder Pickable accounts must be level 7 and be 30 days and older. You may still use the injection method if your XMLs satisfy those requirements. You may run this bot to simply amass accounts so that they may be aged in the future.
+
 # Running the bot
 ### Feature 1: Rolling for God Packs (GPs) 🌟
 - Rerolls accounts opening 1 to 5 packs in mere minutes, from account creation to deletion stopping an instance if it gets a god pack.
