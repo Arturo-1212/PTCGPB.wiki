@@ -25,7 +25,7 @@ In the Accounts folder you will find an inject and extract ahk script. This is s
 #### Step 2: Set-Up MuMu Player
 - Download and install [MuMu Player](https://www.mumuplayer.com/)
 
-- Once you have downloaded Mumu Player, you can skip the entire settings part of Step 2 and all of Step 3 by downloading a preloaded instance [here](https://gofile.io/d/CQaLe1). [Do not touch any settings in this instance] (Current as of version 1.2.0, if the app is updated past this version, go to the Discord for the latest news and updates on the bot and the app.)
+- Once you have downloaded Mumu Player, you can skip the entire settings part of Step 2 and all of Step 3 by downloading a preloaded instance [here](https://gofile.io/d/FjW6kW). [Do not touch any settings in this instance] (Current as of version 1.2.0, if the app is updated past this version, go to the Discord for the latest news and updates on the bot and the app.)
 
 - To set this instance up, open MuMu Multi-instance 12 and click the "+ New" button, then click on Import. Import the downloaded instance. All settings are preloaded and the app is preloaded in this instance.
 
